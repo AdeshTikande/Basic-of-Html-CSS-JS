@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+//     let fruits = ["Apple", "Banana", "Mango", "Orange"];
+//     for(let i = 0; i < fruits.length; i++) {
+//         document.write(fruits[i] + "<br>");
+//     }
+// var age= prompt("Enter your age:");
+// if(age>=18)
+//     {
+//         document.write("You are eligible to vote.");
+
+//     }
+//     else{
+//         document.write("You are not eligible to vote.");
+//     }
+
+// const user = { name:"Adesh",Age:22,City:"Pune"};
+//  const {name,...poo}=user;
+// console.log(poo);
+
+// const color=["red","yellow","blue"];
+// const{first,...other}=color;
+// console.log(other);
+
+
+// const arr1=[1,2,3,4,5];
+// const arr2=[6,7,8,9];
+// var a=[...arr1,...arr2];
+// console.log(a);
+
+// const user={
+//     name:"adesh"
+// };
+// const user1={
+//     name:"tikande"};
+// var b={...user,...user1};
+// console.log(b);
+                        //template literaals
+
+// let name="Adesh"
+// let age=21;
+// console.log(`my name is ${name} and i am ${age} years old`);
+
+// promise constructor
+
+//  var num=Math.floor(Math.random()*10 +1)
+// var ans = new Promise((res,rej)=>
+// {
+//     if(num<=5)
+// {
+//     return res();
+// }
+// else
+// {
+//     return rej();
+// }
+
+// }
+// )
+// ans
+// .then( function()
+// {
+//     console.log(`resolved ${num} `)
+// })
+// .catch(function()
+// {
+//    console.log(`rejected ${num} `)
+// }
+// )
+    
+
+
+async function abcd() {
+  
+    let ans = await  fetch(`https://randomuser.me/api/`)
+    let adesh = await ans.json();
+    console.log(adesh);
+
+} 
+abcd();
+</script>
+</html>
+<!-- 
+var ans= new Promise((res,rej)=>
+{
+    if(true)
+
+{
+    return res("resolve")
+}
+else{
+    return rej("rejected")
+}
+
+});
+
+ans
+.then(function()
+{
+    console.log("accepted");
+})
+.catch(function()
+{
+    console.log("rejected");
+}); --> 

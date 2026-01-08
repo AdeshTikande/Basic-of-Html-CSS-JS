@@ -5,17 +5,133 @@
     <title>Document</title>
 </head>
 <style>
-    .h1.h1
-    {
-        color: red;
+    header, footer, section, article, aside{
+        border: 2px solid lightslategray;
+        margin: 10px;
+        padding: 10px;
+        text-align:left;
+        background-color: lightcyan;
     }
-    .h2
-    {
-        color:green
+    header{
+        background-color: lightblue;
+        animation: Adesh 5s infinite;
     }
+    footer{
+        background-color: lightgray;
+    }
+    .grid ul{
+        list-style-type: none;
+        padding: 0;
+        display: grid;
+        grid-template-columns: repeat(5,1fr);
+        background-color: lightgreen;
+        text-align: center;
+        justify-content: end;
+        border-radius: 5px;
+        border: 2px solid lightblue;
+    }
+.box{
+        width: 100%;
+        height: auto;
+        animation: Adesh 5s infinite;
+    }
+    @keyframes Adesh{
+        0%{background-color: lightblue; }
+        25%{background-color: yellow;}
+        50%{background-color: blue;}
+        75%{background-color: green; }
+        100%{background-color: lightblue;}
+    }
+    .box1{
+        display: flex; /* Changed from grid to flex */
+        justify-content: space-evenly; /* Flex size between each item is equal */
+        justify-content: space-around; 
+        flex-direction: row; /* flex space from border of screen */
+        border: 2px solid lightslategray;
+        margin: 30px;
+        border-radius: 5px;
+    }
+       .item{
+        width: 100px;
+        height: 100px;
+        border: 2px solid black;
+        margin: 10px;
+        text-align: center;
+        align-content: center;
+    
+    }
+    .demo{
+        text-align: center;
+        margin: 20px;
+    }
+    
 </style>
 <body>
-    <div class="h1 h2">Welcome</div>
+    <header class="box">
+         <img src="logo.png" alt="" width="20" height="20"> <h1 >welome to my website</h1>
+        </header>
+        <hr>
+        <nav class="grid">
+            <div class="demo">
+                              <input type="text" placeholder="Search.."/>
+            </div>
+            
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index2.html">Grid</a></li>
+                <li><a href="index3.html">Z-index</a></li>
+                <li><a href="index4.html">Animation</a></li>
+                <li><a href="index5.html">Flex</a></li>
+            </ul>
+        </nav>
+        <hr><hr>
+    </header>
+ <div class="box1">
+        <div class="item"> 
+            <img src="1.jpg" alt="" height="100" width="100">
+        </div>
+        <div class="item">
+            <img src="2.jpg" alt=""  height="100" width="100">
+        </div>
+        <div class="item">
+            <img src="3.jpg" alt=""  height="100" width="100">
+        </div>
+        <div class="item">
+            <img src="4.jpg" alt=""  height="100" width="100">
+        </div>
+        <div class="item">
+            <img src="5.jpg" alt=""  height="100" width="100">
+        </div>
+        <div class="item">
+            <img src="6.jpg" alt=""  height="100" width="100">
+        </div>
+    </div>
+      <section>
+ 
+
+    <a href="About.html" >About</a>
+    <p>This is a paragraph about me. I am learning web development and this is my practice website.</p>
+  </section>
+  <article>
+    <h2>My Hobbies</h2>
+    <p>I enjoy coding, reading books, and playing video games in my free time.</p>
+  </article>
+  
+<aside>
+
+    <h2>Contact Info</h2>
+    <p>Email:adesh@gmail.com</p>
+    <p>Phone:123-456-7890</p>
+</aside>
+<footer>
+    <p>&copy; 2026 my website</p>
+</footer>
+
+
+
+
+
+
     
 </body>
 </html>
